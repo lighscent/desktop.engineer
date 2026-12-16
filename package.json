@@ -56,7 +56,7 @@
     "@vitejs/plugin-vue": "^6.0.10",
     "daisyui": "^5.7.50",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4",
+    "vite": "^8.3.7",
     "vite-plugin-pwa": "^1.3.0",
     "vitest": "^5.0.5"
   }
